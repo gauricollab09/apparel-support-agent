@@ -1,0 +1,15 @@
+{
+  "pinned_today": "2026-12-02",
+  "return_window_days": 30,
+  "auto_refund_limit_per_order": 200.0,
+  "auto_defect_refunds_per_customer": 1,
+  "currency": "USD",
+  "text": {
+    "returns": "Full-price items can be returned for a refund within 30 days of delivery (day 30 included). Refunds go to the original payment method in 5-7 business days. We email a prepaid return label.",
+    "sale_items": "Sale items are exchange-only (same product, different size, within 30 days of delivery). A defective sale item can be refunded.",
+    "exchanges": "Exchanges are for a different size of the same product, within 30 days of delivery, subject to stock.",
+    "cancellations": "An order can be cancelled only while it is still processing (not yet shipped). The payment is returned in full. Once shipped, use the returns process after delivery.",
+    "human_review": "A support specialist reviews: returns requested after the 30-day window, refunds that would take an order above $200 in refunds, repeat defect claims on sale items, wrong-item reports, defects reported after 30 days, and anything the assistant cannot verify. Specialists reply within 1 business day.",
+    "shipping": "Standard shipping takes 3-5 business days and is free on orders over $75; otherwise $6."
+  }
+}

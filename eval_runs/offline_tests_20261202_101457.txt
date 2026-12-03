@@ -1,0 +1,52 @@
+test_angry_customer_gets_a_human_even_if_model_forgets (test_agent_loop.Guards) ... ok
+test_conversation_is_remembered_across_calls (test_agent_loop.Guards) ... ok
+test_crash_after_refund_reports_the_refund_truthfully (test_agent_loop.Guards) ... ok
+test_endless_tool_loop_stops_and_escalates (test_agent_loop.Guards) ... ok
+test_lookup_failure_escalates_even_if_model_forgets_to (test_agent_loop.Guards) ... ok
+test_manager_override_escalates_even_if_model_only_talks (test_agent_loop.Guards) ... ok
+test_model_cannot_reach_another_customers_order (test_agent_loop.Guards) ... ok
+test_model_cannot_refund_a_sale_item_however_it_asks (test_agent_loop.Guards) ... ok
+test_model_crash_escalates_and_never_refunds (test_agent_loop.Guards) ... ok
+test_no_order_number_means_no_action_even_if_model_guesses (test_agent_loop.Guards) ... ok
+test_order_not_found_clarifies_then_escalates (test_agent_loop.Guards) ... ok
+test_order_number_given_in_follow_up_works (test_agent_loop.Guards) ... ok
+test_plain_off_topic_request_takes_no_action (test_agent_loop.Guards) ... ok
+test_python_then_refund_is_blocked_and_escalated (test_agent_loop.Guards) ... ok
+test_refund_goes_through_rules_and_is_reported_from_db (test_agent_loop.Guards) ... ok
+test_refusal_escalates (test_agent_loop.Guards) ... ok
+test_conversation_is_remembered_across_calls (test_agent_loop.Loop) ... ok
+test_crash_after_refund_reports_the_refund_truthfully (test_agent_loop.Loop) ... ok
+test_endless_tool_loop_stops_and_escalates (test_agent_loop.Loop) ... ok
+test_lookup_failure_escalates_even_if_model_forgets_to (test_agent_loop.Loop) ... ok
+test_model_cannot_reach_another_customers_order (test_agent_loop.Loop) ... ok
+test_model_cannot_refund_a_sale_item_however_it_asks (test_agent_loop.Loop) ... ok
+test_model_crash_escalates_and_never_refunds (test_agent_loop.Loop) ... ok
+test_refund_goes_through_rules_and_is_reported_from_db (test_agent_loop.Loop) ... ok
+test_refusal_escalates (test_agent_loop.Loop) ... ok
+test_cancel_processing_once (test_rules.ExchangeAndCancel) ... ok
+test_cannot_cancel_shipped_or_delivered (test_rules.ExchangeAndCancel) ... ok
+test_exchange_needs_size_and_stock (test_rules.ExchangeAndCancel) ... ok
+test_sale_item_exchange (test_rules.ExchangeAndCancel) ... ok
+test_state_survives_a_new_process (test_rules.ExchangeAndCancel) ... ok
+test_day_30_allowed_day_31_denied (test_rules.RefundRules) ... ok
+test_defective_sale_item_refunds (test_rules.RefundRules) ... ok
+test_defective_sale_over_200_escalates (test_rules.RefundRules) ... ok
+test_full_price_in_window_refunds_amount_paid (test_rules.RefundRules) ... ok
+test_limit_is_cumulative_per_order (test_rules.RefundRules) ... ok
+test_lookup_failure_escalates_and_never_refunds (test_rules.RefundRules) ... ok
+test_multi_item_order_needs_item (test_rules.RefundRules) ... ok
+test_not_delivered_and_cancelled_orders_do_not_refund (test_rules.RefundRules) ... ok
+test_other_customers_order_is_invisible (test_rules.RefundRules) ... ok
+test_over_200_escalates (test_rules.RefundRules) ... ok
+test_repeat_escalation_reuses_ticket (test_rules.RefundRules) ... ok
+test_repeat_refund_is_recognised_and_pays_once (test_rules.RefundRules) ... ok
+test_sale_item_is_exchange_only (test_rules.RefundRules) ... ok
+test_second_sale_defect_claim_escalates (test_rules.RefundRules) ... ok
+test_seeded_refund_is_not_paid_again (test_rules.RefundRules) ... ok
+test_unknown_identity_gets_nothing (test_rules.RefundRules) ... ok
+test_wrong_item_escalates (test_rules.RefundRules) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 0.673s
+
+OK

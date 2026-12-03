@@ -1,0 +1,12 @@
+[
+  {"product_id": "P001", "name": "Classic Cotton Tee", "category": "tops", "price": 40.0, "sale_price": null, "stock": {"S": 12, "M": 20, "L": 15, "XL": 6}},
+  {"product_id": "P002", "name": "Merino Crew Sweater", "category": "knitwear", "price": 120.0, "sale_price": null, "stock": {"S": 4, "M": 9, "L": 7, "XL": 2}},
+  {"product_id": "P003", "name": "Slim Fit Chinos", "category": "bottoms", "price": 80.0, "sale_price": null, "stock": {"S": 5, "M": 11, "L": 8, "XL": 3}},
+  {"product_id": "P004", "name": "Rain Shell Jacket", "category": "outerwear", "price": 180.0, "sale_price": null, "stock": {"S": 3, "M": 6, "L": 4, "XL": 1}},
+  {"product_id": "P005", "name": "Wool Overcoat", "category": "outerwear", "price": 320.0, "sale_price": null, "stock": {"S": 2, "M": 3, "L": 2, "XL": 1}},
+  {"product_id": "P006", "name": "Fleece Hoodie", "category": "tops", "price": 90.0, "sale_price": 60.0, "stock": {"S": 6, "M": 4, "L": 2, "XL": 0}},
+  {"product_id": "P007", "name": "Linen Summer Shirt", "category": "tops", "price": 70.0, "sale_price": 35.0, "stock": {"S": 9, "M": 7, "L": 5, "XL": 4}},
+  {"product_id": "P008", "name": "Canvas Sneakers", "category": "footwear", "price": 110.0, "sale_price": 75.0, "stock": {"S": 0, "M": 5, "L": 6, "XL": 2}},
+  {"product_id": "P009", "name": "Down Parka", "category": "outerwear", "price": 400.0, "sale_price": 260.0, "stock": {"S": 1, "M": 2, "L": 2, "XL": 1}},
+  {"product_id": "P010", "name": "Ribbed Beanie", "category": "accessories", "price": 25.0, "sale_price": null, "stock": {"S": 0, "M": 30, "L": 0, "XL": 0}}
+]
